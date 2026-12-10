@@ -1,0 +1,173 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#22d3ee;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a855f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f472b6;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#94a3b8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#64748b;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Animated gradient for flowing effect -->
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#22d3ee;stop-opacity:0.3">
+        <animate attributeName="offset" values="-1;1;-1" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" style="stop-color:#a855f7;stop-opacity:0.3">
+        <animate attributeName="offset" values="-0.5;1.5;-0.5" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" style="stop-color:#f472b6;stop-opacity:0.3">
+        <animate attributeName="offset" values="0;2;0" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    
+    <!-- Particle animation -->
+    <radialGradient id="particleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#22d3ee;stop-opacity:0.8" />
+      <stop offset="70%" style="stop-color:#a855f7;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#f472b6;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- Glow filter for text -->
+    <filter id="textGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Soft glow filter -->
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Animated flowing lines in background -->
+  <g opacity="0.15">
+    <path d="M0,100 Q300,50 600,100 T1200,100" fill="none" stroke="url(#flowGradient)" stroke-width="2">
+      <animate attributeName="d" values="M0,100 Q300,50 600,100 T1200,100; M0,120 Q300,150 600,120 T1200,120; M0,100 Q300,50 600,100 T1200,100" dur="10s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0,200 Q300,250 600,200 T1200,200" fill="none" stroke="url(#flowGradient)" stroke-width="1.5">
+      <animate attributeName="d" values="M0,200 Q300,250 600,200 T1200,200; M0,180 Q300,130 600,180 T1200,180; M0,200 Q300,250 600,200 T1200,200" dur="12s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0,50 Q300,0 600,50 T1200,50" fill="none" stroke="url(#flowGradient)" stroke-width="1">
+      <animate attributeName="d" values="M0,50 Q300,0 600,50 T1200,50; M0,70 Q300,100 600,70 T1200,70; M0,50 Q300,0 600,50 T1200,50" dur="14s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <!-- Floating particles -->
+  <g id="particles">
+    <circle cx="100" cy="80" r="3" fill="url(#particleGlow)">
+      <animate attributeName="cy" values="80;60;80" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="200" cy="180" r="2" fill="url(#particleGlow)">
+      <animate attributeName="cy" values="180;200;180" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="350" cy="60" r="2.5" fill="url(#particleGlow)">
+      <animate attributeName="cy" values="60;40;60" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="500" cy="220" r="2" fill="url(#particleGlow)">
+      <animate attributeName="cy" values="220;240;220" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.7;0.3" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="650" cy="90" r="3" fill="url(#particleGlow)">
+      <animate attributeName="cy" values="90;70;90" dur="6.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="6.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="800" cy="170" r="2.5" fill="url(#particleGlow)">
+      <animate attributeName="cy" values="170;150;170" dur="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.9;0.4" dur="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="950" cy="50" r="2" fill="url(#particleGlow)">
+      <animate attributeName="cy" values="50;30;50" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="5.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1100" cy="210" r="3" fill="url(#particleGlow)">
+      <animate attributeName="cy" values="210;230;210" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="9s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Decorative geometric shapes (subtle, animated) -->
+  <g opacity="0.08">
+    <rect x="150" y="40" width="60" height="60" fill="#22d3ee" transform="rotate(45 180 70)">
+      <animate attributeName="transform" values="rotate(45 180 70); rotate(405 180 70)" dur="20s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="900" y="180" width="40" height="40" fill="#a855f7" transform="rotate(-30 920 200)">
+      <animate attributeName="transform" values="rotate(-30 920 200); rotate(330 920 200)" dur="25s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="400" cy="240" r="30" fill="#f472b6">
+      <animate attributeName="r" values="30;20;30" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <ellipse cx="1000" cy="80" rx="50" ry="20" fill="#22d3ee">
+      <animate attributeName="rx" values="50;30;50" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="ry" values="20;35;20" dur="12s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+  
+  <!-- Grid pattern overlay (very subtle) -->
+  <g opacity="0.03">
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-width="0.5"/>
+    </pattern>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+  </g>
+  
+  <!-- Foreground content - Title and Subtitle (always on top) -->
+  <g filter="url(#textGlow)">
+    <!-- Main Title -->
+    <text x="600" y="130" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="800" fill="url(#titleGradient)" letter-spacing="-1.5">
+      Awesome Serverless Observability
+    </text>
+    
+    <!-- Subtitle -->
+    <text x="600" y="185" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.5">
+      Curated SaaS &amp; Open-Source Tools for Distributed Tracing, Cold Start Analysis &amp; Event-Driven Debugging
+    </text>
+    
+    <!-- Badge row -->
+    <g transform="translate(600, 230)">
+      <!-- Last Updated Badge -->
+      <rect x="-280" y="-8" width="160" height="28" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1" filter="url(#softGlow)"/>
+      <text x="-200" y="6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#94a3b8">📅 Updated Mar 2026</text>
+      
+      <!-- Stars Badge -->
+      <rect x="-100" y="-8" width="100" height="28" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1" filter="url(#softGlow)"/>
+      <text x="-50" y="6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#fbbf24">⭐ Star this repo</text>
+      
+      <!-- Contributions Badge -->
+      <rect x="20" y="-8" width="140" height="28" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1" filter="url(#softGlow)"/>
+      <text x="90" y="6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#22d3ee">🤝 PRs Welcome</text>
+      
+      <!-- License Badge -->
+      <rect x="180" y="-8" width="100" height="28" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1" filter="url(#softGlow)"/>
+      <text x="230" y="6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#a855f7">📄 MIT</text>
+    </g>
+  </g>
+  
+  <!-- Bottom accent line -->
+  <line x1="300" y1="280" x2="900" y2="280" stroke="url(#titleGradient)" stroke-width="2" opacity="0.6">
+    <animate attributeName="opacity" values="0.3;0.6;0.3" dur="4s" repeatCount="indefinite"/>
+  </line>
+</svg>
