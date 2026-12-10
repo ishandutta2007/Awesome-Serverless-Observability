@@ -2,6 +2,15 @@
 
 ![Banner](assets/banner.svg)
 
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+</p>
+
+<p align="right">
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
 ## 📊 Sector Overview & Market Dynamics
 
 The **serverless observability market** is estimated at **$2.8B–$3.5B ARR (2024)**, growing at ~25% CAGR as enterprises migrate event-driven workloads to Lambda, Cloudflare Workers, and Azure Functions. The sector is **moderately concentrated**: the top 4 vendors (Datadog, Dynatrace, New Relic, Splunk) capture ~55% of spend, but a long tail of specialized players (Lumigo, Dashbird, Thundra, Honeycomb) serves distinct niches—cold-start intelligence, agentless ingestion, line-level debugging, and high-cardinality analytics—preventing a pure winner-take-all dynamic.
@@ -85,6 +94,27 @@ The **serverless observability market** is estimated at **$2.8B–$3.5B ARR (202
 - **Agentless vs. agent-based matters**: Dashbird uses read-only CloudWatch access with no code changes, while Lumigo and OpenTelemetry require instrumentation (auto or manual). Evaluate operational overhead against visibility depth.
 - **SaaS platforms vary in focus**: Thundra emphasizes line-level debugging and security, Lumigo emphasizes AI-assisted root cause and async tracing, Dashbird emphasizes cost-efficient agentless monitoring, and X-Ray is AWS-native with limited cross-cloud utility.
 - **Pricing models differ**: Dashbird charges per invocation with no seat fees; Lumigo and others typically charge per trace/invocation. At scale, the cost delta between SaaS and self-hosted OpenTelemetry + Jaeger can be significant, but the operational cost of self-hosting is non-trivial.
+
+---
+
+## 🌟 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Serverless-Observability&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Serverless-Observability&type=date&legend=top-left)
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Serverless-Observability&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Serverless-Observability&type=date&legend=top-left)
+
+---
+
+## ☕ Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing improvements
+- 📢 **Sharing** with your team and network
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support keeps this list updated and comprehensive. Thank you! 🙏
 
 ---
 
