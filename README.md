@@ -38,7 +38,7 @@ The **serverless observability market** is estimated at **$2.8B–$3.5B ARR (202
 
 ## 🛠️ Open-Source GitHub Projects
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Grafana](https://github.com/grafana/grafana)** | [![Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) **78.6K** | The leading open-source visualization platform. Pairs with Tempo, Loki, Prometheus for full serverless observability stack. |
 | **[Prometheus](https://github.com/prometheus/prometheus)** | [![Stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers) **68.5K** | CNCF-graduated metrics engine. With CloudWatch exporter, scrapes Lambda invocations, errors, duration, cold starts. |
@@ -59,7 +59,7 @@ The **serverless observability market** is estimated at **$2.8B–$3.5B ARR (202
 | **[OpenTelemetry JS Contrib](https://github.com/open-telemetry/opentelemetry-js-contrib)** | [![Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-js-contrib?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-js-contrib/stargazers) **950** | Node.js auto-instrumentation for Express, Fastify, AWS SDK, GraphQL, and Lambda runtime. |
 | **[Testkube](https://github.com/kubeshop/testkube)** | [![Stars](https://img.shields.io/github/stars/kubeshop/testkube?style=social&color=white)](https://github.com/kubeshop/testkube/stargazers) **1.7K** | Kubernetes-native testing framework; includes observability for serverless-style workloads on K8s (Knative, KEDA). |
 
-> **Sorting**: By GitHub stars (descending). Stars fetched Dec 2024. Badges link to each repo's stargazers page.
+> **Sorting**: By GitHub_Stars (descending). GitHub_Stars fetched Dec 2024. Badges link to each repo's stargazers page.
 
 ### 🎯 Recommended Open-Source Stack for Serverless
 
@@ -80,7 +80,7 @@ The **serverless observability market** is estimated at **$2.8B–$3.5B ARR (202
 
 1. **Fork** the repo
 2. **Add/edit entries** in `README.md` (follow existing table format)
-3. **Include**: name, link, pricing, free tier, company size (SaaS) / stars (OSS), 1–2 sentence description, category
+3. **Include**: name, link, pricing, free tier, company size (SaaS) / GitHub_Stars (OSS), 1–2 sentence description, category
 4. **Submit PR** with a short explanation
 
 ⭐ **Star the repo** if you find it useful!
